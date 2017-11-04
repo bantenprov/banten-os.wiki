@@ -9,7 +9,7 @@
    - [Menambah Repository Lokal Debian](https://github.com/bantenprov/banten-os/wiki/repository-lokal-debian)
    - Memilih Tema untuk desktop LXDE
    - [Instal Paket Aplikasi Remastersys](https://github.com/bantenprov/banten-os/wiki/aplikasi-remastersys)
-   - Instal Paket Aplikasi dpkg-repack
+   - [Instal Paket Aplikasi dpkg-repack](https://github.com/bantenprov/banten-os/wiki/apliaksi-dpkg-repack)
    - Instal Paket Aplikasi Linphone
    - Instal Paket Aplikasi Bleachbit
    - Instal Paket Aplikasi WPS Office
