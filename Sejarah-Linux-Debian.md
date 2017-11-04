@@ -1,25 +1,2 @@
 ## Sejarah GNU/Linux
 Linux merupakan sistem operasi bertipe Unix modular. Linux memiliki banyak disain yang berasal dari disain dasar Unix yang dikembangkan dalam kurun waktu 1970-an hingga 1980 an. Faktor ketersediaannya dan kompatibilitasnya yang tinggi menyebabkannya Unix dapat digunakan, disalin dan dimodifikasi secara luas oleh institusi-institusi akademis dan pada pebisnis. Namun satu hal yang sangat disayangkan pada waktu itu adalah kita tidak bisa sembarangan memodifikasi dan menyebar luaskan Unix secara bebas ke masyarakat umum.
-### Open Source Software
-Open Source Software pertamakali di populerkan oleh Eric Raymond.Software yang dalam pengembangannya menganut sistem Open Source, dan biasanya mencapai tahap kematangan lebih cepat dibandingkan dengan software komersial yang menggunakan Close Source ( kode tertutup ).
-Open Source berarti kode program dari software tersebut dapat di buka oleh siapa saja, sehingga siapa pun dapat melihat keunggulan, kelemahan dari software itu dengan cepat, lalu kalau mampu dapat memperbaikinya, dan seterusnya tanpa harus membayar apapun, dan harus memenuhi kriteria sebagai berikut : 
-1. Pendistribusian ulang secara bebas, misalnya distro-distro Linux yang dapat diperoleh secara gratis.
-2. Source code dari perangkat lunak harus disertakan atau disimpan ditempat yang dapat diakses setiap orang, misalnya melalui jaringan internet dimana setiap orang dapat mengunduh program tanpa dikenakan biaya.
-3. Hasil modifikasi source code atau turunan dari program yang menggunakan lisensi open source, dapat didistribusikan menggunakan lisensi yang sama seperti program asalnya.
-4. Untuk menjaga integritas source code milik pembuat perangkat lunak,lisensi yang digunakan pada program dapat melarang pendistribusian source code yang telah dimodifikasi, kecuali lisensi itu mengijinkan pendistribusian patch files (potongan file program) yang bertujuan memodifikasi program tersebut dengan disertakan source code dari program asal.
-5. Lisensi pada open source tidak boleh menciptakan diskriminasi terhadap pihak lain baik secara individu atau kelompok.
-6. Tidak boleh membatasi seseorang terhadap pemanfaatan open source dalam suatu bidang tertentu. Sebagai contoh, tidak ada pembatasan program tersebut terhadap penggunaan dalam bidang bisnis, atau terhadap pemanfaatan dalam bidang riset genetik.
-7. Hak-hak yang dicantumkan pada program tersebut harus dapat diterapkan pada semua yang menerima tanpa perlu dikeluarkannya lisensi tambahan oleh pihak-pihak tersebut.
-8. Lisensi tersebut tidak diperbolehkan bersifat spesifik terhadap suatu produk. Hak-hak yang tercantum pada suatu program tidak boleh tergantung pada apakah program tersebut merupakan bagian dari satu distribusi perangkat lunak tertentu atau tidak. Sekalipun program diambil dari distribusi tersebut dan digunakan atau didistribusikan selaras dengan lisensi program itu, semua pihak yang menerima harus memiliki hak yang sama seperti pada pendistribusian perangkat lunak asal.
-9. Lisensi tersebut tidak diperbolehkan membatasi perangkat lunak lain.
-#### Beberapa keuntungan dari penggunaan open source software, yaitu:
-1. Adanya hak untuk mendistribusikan modifikasi dan perbaikan pada kode.
-2. Ketersediaan source code dan hak untuk memodifikasi.
-3. Tidak disandera vendor, open source menggunakan format data terbuka, sehingga data menjadi transparan dan bisa dengan bebas diproses di sistem komputer yang berbeda-beda, sambil tetap menjaga keamananya. Dengan demikian, konsumen tidak lagi terikat pada kemauan vendor untuk dapat menggunakan data-datanya.
-4. Banyaknya tenaga (SDM) untuk mengerjakan proyek, proyek open source biasanya menarik banyak developer, misalnya pengembangan web server Apache menarik ribuan orang untuk ikut mengembangkan dan memantau.
-5. Kesalahan (bugs, error) lebih cepat ditemukan dan diperbaiki, hal ini dikarenakan jumlah developer-nya sangat banyak dan tidak dibatasi. Visual inspection (eye-balling) merupakan salah satu metodologi pencarian bugs yang paling efektif. Selain itu, source code yang tersedia membuat setiap orang dapat mengusulkan perbaikan tanpa harus menunggu dari vendor.
-6. Kualitas produk lebih terjamin, hal ini dikarenakan evaluasi dapat dilakukan oleh banyak orang sehingga kualitas produk dapat lebih baik. Namun, hal ini hanya berlaku untuk produk open source yang ramai dikembangkan orang. Tidak selamanya open source dikembangkan oleh banyak orang, karena bisa juga dilakukan oleh individual.
-7. Hemat biaya, sebagian besar developer ini tidak dibayar. Dengan demikian, biaya dapat dihemat dan digunakan untuk pengeluaran yang tidak dapat ditunda, misal membeli server untuk hosting web.
-8. Tidak mengulangi development, pengulangan (re-inventing the wheel) merupakan pemborosan. Adanya source code yang terbuka membuka jalan bagi seorang programmer untuk melihat solusi-solusi yang pernah dikerjakan oleh orang lain. Namun, pada kenyataannya tetap banyak pengulangan.
-9. User dapat memodifikasi dan mengunci agar hanya kalangan terbatas yang dapat membaca kode dan memodifikasinya.
-10. Mencegah software privacy yang melanggar hukum.
