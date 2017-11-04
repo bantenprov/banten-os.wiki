@@ -1,2 +1,2 @@
-## Sejarah GNU/Linux
+## Sejarah GNU/Linux Debian
 Linux merupakan sistem operasi bertipe Unix modular. Linux memiliki banyak disain yang berasal dari disain dasar Unix yang dikembangkan dalam kurun waktu 1970-an hingga 1980 an. Faktor ketersediaannya dan kompatibilitasnya yang tinggi menyebabkannya Unix dapat digunakan, disalin dan dimodifikasi secara luas oleh institusi-institusi akademis dan pada pebisnis. Namun satu hal yang sangat disayangkan pada waktu itu adalah kita tidak bisa sembarangan memodifikasi dan menyebar luaskan Unix secara bebas ke masyarakat umum.
