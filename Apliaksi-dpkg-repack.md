@@ -12,4 +12,4 @@ dev@bantos:~$ su
 Sandi : (root passwd)
 root@bantos:/home/dev# dpkg-repack linphone
 ```
-![Repack](https://2.bp.blogspot.com/-2iGtfe_0Psk/WfVKnZ-ufUI/AAAAAAAAA54/ei7cUhcR8N4vZW6K9Jh-DUubKGl587jWQCLcBGAs/s1600/repack.png)
+![Repack](https://2.bp.blogspot.com/-V9qi0uy6yz8/Wf24QNL-RYI/AAAAAAAACdQ/Zsl5UL8MOEcpNcOd3Mq3Gg_0hg_npqyVQCLcBGAs/s1600/repack.png)
