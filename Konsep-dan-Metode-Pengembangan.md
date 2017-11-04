@@ -1,0 +1,11 @@
+## Konsep Pengembangan Distro linux BantOS
+Pembuatan distro BantOS tidak hanya semata-mata hanya mencoba ataupun melakukan sebuah eksperimen tetapi distro yang dibuat ini akan bermanfaat jika dikembangkan kembali. Ada banyak alasan mengapa Organisasi Pemerintahan sebaiknya melakukan migrasi untuk menggunakan OSS. Selain aspek biaya yang murah, atau tanpa biaya bahkan karena tanpa perlu membeli lisensi, yaitu free (Bebas/Terbuka) dimana maksudnya adalah bebas untuk menggunakan/menjalankan, menyalin, mengedarkan/menyebarluaskan, mempelajari, mengubah serta memperbaiki perangkat lunak tersebut. 
+
+Keuntungan yang lain adalah mudah dipelajari dan dapat dimodifikasi sesuai keinginan, mudah didapatkan karena tersedia sangat banyak di internet, memiliki perkembangan yang cepat (didukung komunitas yang sangat besar), dan tersedia beragam aplikasi di dalamnya.
+
+Jadi dengan kelebihan dan kemudahan yang dimiliki oleh OSS seperti ini, sebenarnya tidak ada alasan untuk tidak memulai migrasi dari software lama ke software baru ini. Bagi Pemerintah, khususnya Pemerintah Daerah [Provinsi Banten](http://bantenprov.go.id) sudah menjadi suatu keharusan untuk mengimplementasikan Open Source Software ini. Karena Pemerintah seharusnya menjadi yang terdepan untuk memberikan contoh dalam pelaksanaan berbagai kebijakan yang dikeluarkan
+
+## Metode Pengembangan Distro Linux Debian BantOS
+Remastering atau Membuat distro dari turunan distro besar yang sudah mapan. Biasanya distro tersebut banyak dipakai sebagai basis atau rujukan pembuatan distro. Perkembangan distro Linux sangat pesat dengan adanya komunitas, seperti halnya bukan masalah mudah atau sulit, tetapi apa yang dapat kita berikan untuk kehidupan yang lebih baik. 
+
+Begitu juga halnya pembuatan distro, bukan hanya untuk diri sendiri walau itu legal akan tetapi distro diharapkan dapat dikembangkan serta dikaji kembali sehingga lebih baik dan dapat bermanfaat bagi komunitas atau masyarakat umum. Hampir 80% Distro linux yang beredar saat ini di buat menggunakan konsep ini. Pada dasarnya Remastering adalah sebuah cara untuk membuat linux-linux yg baru dan lebih lengkap, dimana linux sangat dibutuh kan karena Salah satu kelebihan dari system operasi linux adalah tidak mengenal virus.
