@@ -1,4 +1,3 @@
-# **PENDAHULUAN**
 ## **Sistem Operasi**
 
 Sistem Operasi (SO, atau dalam bahasa Inggris: Operating System atau OS) adalah suatu software sistem yang bertugas untuk melakukan kontrol dan manajemen hardware serta operasi-operasi dasar sistem, termasuk menjalankan software aplikasi seperti program program pengolah kata dan browser web.
