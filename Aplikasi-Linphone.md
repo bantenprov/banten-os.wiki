@@ -1,4 +1,4 @@
-Linphone adalah Softphone VOIP yang merupakan internet ponsel open source atau Voice Over IP phone (VoIP). Dengan linphone kita dapat berkomunikasi secara bebas dengan orang-orang melalui internet atau jaringan lokal dengan suara. Linphone menggunakan protokol SIP, sebuah standar terbuka untuk telepon internet.Install Aplikasi Melalui terminal :
+Linphone adalah Softphone VOIP yang merupakan internet ponsel open source atau Voice Over IP phone (VoIP). Dengan linphone kita dapat berkomunikasi secara bebas dengan orang-orang melalui internet atau jaringan lokal dengan suara. Linphone menggunakan protokol SIP, sebuah standar terbuka untuk telepon internet. Install Aplikasi Melalui terminal :
 ```sh
 dev@bantos:~$ su
 Sandi : (root passwd)
