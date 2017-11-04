@@ -15,4 +15,5 @@
    - Instal Paket Aplikasi WPS Office
    - Instal Paket Aplikasi Audacious
    - Instal Paket Aplikasi Wine
+   - Uninstall Paket Aplikasi LibreOffice
 7. 
