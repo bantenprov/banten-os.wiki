@@ -2,7 +2,7 @@
 
 
 
-# Paket Aplikasi
+## Paket Aplikasi Tambahan
  - [Aplikasi dpkg-repack](https://github.com/bantenprov/banten-os/wiki/aplikasi-dpkg-repack)
  - [Aplikasi Linphone](https://github.com/bantenprov/banten-os/wiki/aplikasi-linphone)
  - [Aplikasi BleachBit](https://github.com/bantenprov/banten-os/wiki/aplikasi-bleachbit)
