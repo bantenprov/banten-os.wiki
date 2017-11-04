@@ -1,1 +1,1 @@
-Welcome to the banten-os wiki!
+Welcome to the Banten OS wiki!
