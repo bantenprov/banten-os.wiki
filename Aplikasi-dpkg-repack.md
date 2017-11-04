@@ -1,4 +1,4 @@
-dpkg-repack adalah sebuah aplikasi untuk membuat file .deb dari aplikasi yang sudah terinstall di distro linux berbasis Debian (Debian, Ubuntu, Linux Mint, Elementary OS, Blankon, dsb). Install Aplikasi dpkg-repack Melalui terminal :
+dpkg-repack adalah sebuah aplikasi untuk membuat file .deb dari aplikasi yang sudah terinstall di distro linux berbasis Debian (Debian, Ubuntu, Linux Mint, Elementary OS, Blankon, dsb). Install Aplikasi dpkg-repack melalui terminal :
 ```sh
 dev@bantos:~$ su
 Sandi : (root passwd)
