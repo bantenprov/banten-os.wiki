@@ -11,7 +11,7 @@
    - [Instal Paket Aplikasi Remastersys](https://github.com/bantenprov/banten-os/wiki/aplikasi-remastersys)
    - [Instal Paket Aplikasi dpkg-repack](https://github.com/bantenprov/banten-os/wiki/apliaksi-dpkg-repack)
    - [Instal Paket Aplikasi Linphone](https://github.com/bantenprov/banten-os/wiki/aplikasi-linphone)
-   - [Instal Paket Aplikasi BleachBit](https://github.com/bantenprov/banten-os/wiki/Aplikasi-Bleachbit)
+   - [Instal Paket Aplikasi BleachBit](https://github.com/bantenprov/banten-os/wiki/aplikasi-bleachbit)
    - Instal Paket Aplikasi WPS Office
    - Instal Paket Aplikasi Audacious
    - Instal Paket Aplikasi Wine
