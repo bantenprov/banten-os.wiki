@@ -8,4 +8,4 @@ root@bantos:/home/dev# cd Unduhan/
 root@bantos:/home/dev/unduhan# dpkg –i remastersys_3.0.0-1_all.deb
 root@bantos:/home/dev/Unduhan# apt-get install -f
 ```
-Melalui perintah-perintah diatas secara otomatis system akan mengecek file-file repository. Ini akan memakan waktu beberapa menit, tunggu sampai proses selesai.
+Melalui perintah-perintah diatas secara otomatis system akan menginstall aplikasi Remastersys. Ini akan memakan waktu beberapa menit, tunggu sampai proses selesai.
