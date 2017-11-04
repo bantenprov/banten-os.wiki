@@ -3,4 +3,4 @@ Selamat Datang di BantOS wiki!
 1. Pendahuluan
 2. Latar Belakang
 3. Sejarah Linux Debian
-4. Persiapan Paket Instalasi dan Konfigurasi
+4. Persiapan Instalasi Paket dan Konfigurasi
