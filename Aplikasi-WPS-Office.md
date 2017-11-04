@@ -7,6 +7,6 @@ root@bantos:/home/dev/Unduhan# wget http://kdl.cc.ksosoft.com/wps-community/down
 root@bantos:/home/dev/unduhan# dpkg –i wps-office_10.1.0.5672~a21_i386.deb
 root@bantos:/home/dev/Unduhan# apt-get install -f
 ```
-Menjalankan Aplikasi WPS Office di Desktop 
+Menjalankan Aplikasi WPS Office via Desktop 
 
 ![WPS Office](https://3.bp.blogspot.com/-OzGfEs8BYyM/Wf2_4b0Gd5I/AAAAAAAACdg/J09y7NjkrvgoYvNKtouuBH9CJarMdg75QCLcBGAs/s1600/wps.png)
