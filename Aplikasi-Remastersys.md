@@ -5,6 +5,7 @@ Melalui terminal :
 dev@bantos:~$ su
 Sandi : (root passwd)
 root@bantos:/home/dev# cd Unduhan/
+root@bantos:/home/dev/Unduhan# wget http://ftp.psu.ac.th/pub/remastersys/remastersys_3.0.0-1_all.deb
 root@bantos:/home/dev/unduhan# dpkg –i remastersys_3.0.0-1_all.deb
 root@bantos:/home/dev/Unduhan# apt-get install -f
 ```
