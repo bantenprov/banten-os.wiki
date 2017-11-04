@@ -6,7 +6,7 @@
 4. [Sejarah Linux Debian](https://github.com/bantenprov/banten-os/wiki/sejarah-linux-debian)
 5. Instalasi OS Linux Debian
 6. Instalasi Paket dan Konfigurasi
-   - Menambah Repository Lokal Debian
+   - [Menambah Repository Lokal Debian](https://github.com/bantenprov/banten-os/wiki/repository-lokal-debian)
    - Memilih Tema untuk desktop LXDE
    - Instal Paket Aplikasi Remastersys
    - Instal Paket Aplikasi dpkg-repack
