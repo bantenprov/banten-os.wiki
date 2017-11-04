@@ -1,4 +1,4 @@
-# Paket Instalasi
+# Paket Aplikasi
  - Aplikasi Remastersys
  - Aplikasi dpkg-repack
  - Aplikasi Linphone
