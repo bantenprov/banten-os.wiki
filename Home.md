@@ -2,5 +2,6 @@
 ## Daftar Isi
 1. [Pendahuluan](https://github.com/bantenprov/banten-os/wiki/Pendahuluan)
 2. [Latar Belakang](https://github.com/bantenprov/banten-os/wiki/Latar-Belakang)
-3. [Sejarah Linux Debian](https://github.com/bantenprov/banten-os/wiki/Sejarah-Linux-Debian)
-4. Persiapan Instalasi Paket dan Konfigurasi
+3. Konsep dan Metode Pengembangan
+4. [Sejarah Linux Debian](https://github.com/bantenprov/banten-os/wiki/Sejarah-Linux-Debian)
+5. Persiapan Instalasi Paket dan Konfigurasi
