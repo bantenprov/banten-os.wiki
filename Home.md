@@ -6,12 +6,12 @@
 4. [Sejarah Linux Debian](https://github.com/bantenprov/banten-os/wiki/Sejarah-Linux-Debian)
 5. Instalasi OS Linux Debian
 6. Instalasi Paket dan Konfigurasi
-   - Menambah Repository Lokal Debian
-   - Memilih Tema untuk desktop LXDE
-   - Instal Paket Aplikasi Remastersys
-   - Instal Paket Aplikasi dpkg-repack
-   - Instal Paket Aplikasi Linphone
-   - Instal Paket Aplikasi Bleachbit
-   - Instal Paket Aplikasi WPS Office
-   - Instal Paket Aplikasi Audacious
-   - Instal Paket Aplikasi Wine
+6.1. Menambah Repository Lokal Debian
+6.2. Memilih Tema untuk desktop LXDE
+6.3. Instal Paket Aplikasi Remastersys
+6.3. Instal Paket Aplikasi dpkg-repack
+6.4. Instal Paket Aplikasi Linphone
+6.4. Instal Paket Aplikasi Bleachbit
+6.5. Instal Paket Aplikasi WPS Office
+6.6. Instal Paket Aplikasi Audacious
+6.7. Instal Paket Aplikasi Wine
