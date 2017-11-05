@@ -10,5 +10,5 @@
  - [Aplikasi Audacious](https://github.com/bantenprov/banten-os/wiki/aplikasi-audacious)
 
 #### Panduan Voip Banten
- - Pada HP Android
+ - [Pada HP Android](https://github.com/bantenprov/banten-os/wiki/client-voip-di-HP)
 
