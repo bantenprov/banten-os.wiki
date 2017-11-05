@@ -19,3 +19,18 @@ Download dan Install di Playstore :
 7. Sekarang pilih tipe akun, pilih SIP, nanti akan muncul konfigurasi untuk akun SIP nya.
 
 ![Seting Voip DI HP](https://4.bp.blogspot.com/-5nr7vXK3pvk/Wf719Hf0JnI/AAAAAAAAA7Q/cW1SU6tnKfYe0FdbHIlOHTeLJnsKAsUNQCLcBGAs/s320/seting-voip-6.png) ![Seting Voip di HP](https://1.bp.blogspot.com/-9fW_KRHOb6Y/Wf719XPjEqI/AAAAAAAAA7U/rfmYuBlYync0CA70SH_BJjiFOhWt26WtACLcBGAs/s320/seting-voip-7.png)
+
+8. Ubah Account dengan Akun kit a
+Contoh :
+```sh
+Accounts Name : Test Voip ( Bebas )
+Host : host yang diberikan pihak kami, 
+Username : diberikan dari Pihak Kami
+Password : diberikan dari Pihak Kami
+```
+
+![Seting Voip DI HP](https://3.bp.blogspot.com/-e6ooPAWvq7Y/Wf7-2P6uuKI/AAAAAAAAA8A/hMtIFGg4jf88v4zcL4oVuCaZwyJAsr9zQCLcBGAs/s320/Seting-voip-10.png) ![Seting Voip DI HP](https://3.bp.blogspot.com/--xn0jUkJoFo/Wf7-1-TKw7I/AAAAAAAAA78/wPmSQ_ByZq0HC4fJxQZkIP5vgAkVapiWgCLcBGAs/s320/seting-voip-11.png) ![Seting Voip DI HP](https://2.bp.blogspot.com/-2WDwrvPKDbs/Wf7-116b_sI/AAAAAAAAA74/P0GZ1GGSYl8H1Jn7CzF06cbeKWbCVgkpgCLcBGAs/s320/seting-voip-12.png)  ![Seting Voip DI HP](https://2.bp.blogspot.com/-cz8FcX3PXe0/Wf7-3DxDHuI/AAAAAAAAA8E/67B6C_avcE4UAa40mqdX0ld5NO8UbV3NwCLcBGAs/s320/seting-voip-13.png)
+
+9. Klik simpan. dan kembali ke menu awal. Dan pastikan akun SIP kita sudah Ready ( Warna Hijau ).
+
+![Seting Voip DI HP](https://4.bp.blogspot.com/-KHDBGQs9sRo/Wf8BLOsITAI/AAAAAAAAA8c/TFSU4htKQWUcs8QDBaL1yfciLFGv0Bo8QCLcBGAs/s320/seting-voip-13.png)
