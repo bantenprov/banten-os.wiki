@@ -16,5 +16,6 @@ Download dan Install di Playstore :
 
 ![Seting Voip DI HP](https://3.bp.blogspot.com/-0zr7e2y7Auc/Wf718sB9cBI/AAAAAAAAA7I/r-TtFQairFo8YtR1ECH__XZSJRJC5iNPACLcBGAs/s320/seting-voip-4.png) ![Seting Voip DI HP](https://4.bp.blogspot.com/-0bCeYV77jOU/Wf7182Wv1nI/AAAAAAAAA7M/Et0rhbkRNSIO-d_wySdeVSvhYW6PYeWiQCLcBGAs/s320/seting-voip-5.png)
 
+7. Sekarang pilih tipe akun, pilih SIP, nanti akan muncul konfigurasi untuk akun SIP nya.
 
-
+![Seting Voip DI HP](https://4.bp.blogspot.com/-5nr7vXK3pvk/Wf719Hf0JnI/AAAAAAAAA7Q/cW1SU6tnKfYe0FdbHIlOHTeLJnsKAsUNQCLcBGAs/s320/seting-voip-6.png) ![Seting Voip di HP](https://1.bp.blogspot.com/-9fW_KRHOb6Y/Wf719XPjEqI/AAAAAAAAA7U/rfmYuBlYync0CA70SH_BJjiFOhWt26WtACLcBGAs/s320/seting-voip-7.png)
