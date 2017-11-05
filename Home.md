@@ -16,5 +16,4 @@
    - [Instal Paket Aplikasi WPS Office](https://github.com/bantenprov/banten-os/wiki/aplikasi-wPS-office)
    - [Instal Paket Aplikasi Audacious](https://github.com/bantenprov/banten-os/wiki/aplikasi-audacious)
    - Instal Paket Aplikasi Wine
-   - Instal Paket Firmware Driver
    - Uninstall Paket Aplikasi LibreOffice
