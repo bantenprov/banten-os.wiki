@@ -31,6 +31,6 @@ Password : diberikan dari Pihak Kami
 
 ![Seting Voip DI HP](https://3.bp.blogspot.com/-e6ooPAWvq7Y/Wf7-2P6uuKI/AAAAAAAAA8A/hMtIFGg4jf88v4zcL4oVuCaZwyJAsr9zQCLcBGAs/s320/Seting-voip-10.png) ![Seting Voip DI HP](https://3.bp.blogspot.com/--xn0jUkJoFo/Wf7-1-TKw7I/AAAAAAAAA78/wPmSQ_ByZq0HC4fJxQZkIP5vgAkVapiWgCLcBGAs/s320/seting-voip-11.png) ![Seting Voip DI HP](https://2.bp.blogspot.com/-2WDwrvPKDbs/Wf7-116b_sI/AAAAAAAAA74/P0GZ1GGSYl8H1Jn7CzF06cbeKWbCVgkpgCLcBGAs/s320/seting-voip-12.png)  ![Seting Voip DI HP](https://2.bp.blogspot.com/-cz8FcX3PXe0/Wf7-3DxDHuI/AAAAAAAAA8E/67B6C_avcE4UAa40mqdX0ld5NO8UbV3NwCLcBGAs/s320/seting-voip-13.png)
 
-9. Klik simpan. dan kembali ke menu awal. Dan pastikan akun SIP kita sudah Ready ( Warna Hijau ).
+9. Klik simpan. dan kembali ke menu awal. Dan pastikan akun SIP kita sudah Ready.
 
 ![Seting Voip DI HP](https://4.bp.blogspot.com/-KHDBGQs9sRo/Wf8BLOsITAI/AAAAAAAAA8c/TFSU4htKQWUcs8QDBaL1yfciLFGv0Bo8QCLcBGAs/s320/seting-voip-13.png)
